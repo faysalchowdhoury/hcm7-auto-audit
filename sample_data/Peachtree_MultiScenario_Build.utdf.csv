@@ -1,0 +1,125 @@
+[Network]
+Scenario,Build
+Corridor,Peachtree St Corridor (NGSIM)
+
+[Lanes]
+RECORDNAME,INTID,NAME,CONTROL,NBL,NBT,NBR,SBL,SBT,SBR,EBL,EBT,EBR,WBL,WBT,WBR
+Lanes,1,Peachtree St & 10th St,Signalized,1,2,1,1,2,1,,,,,,
+Lanes,2,Peachtree St & 11th St,Signalized,1,2,1,1,2,1,,,,,,
+Lanes,3,Peachtree St & 12th St,Signalized,1,2,1,1,2,1,,,,,,
+Lanes,4,Peachtree St & 13th St,Signalized,,2,1,1,2,1,,,,,,
+Lanes,5,Peachtree St & 14th St,Signalized,1,2,1,1,2,1,,,,,,
+
+[Volume]
+RECORDNAME,INTID,NAME,CONTROL,NBL,NBT,NBR,SBL,SBT,SBR,EBL,EBT,EBR,WBL,WBT,WBR
+Volume,1,Peachtree St & 10th St,Signalized,473,845,299,380,869,315,,,,,,
+Volume,2,Peachtree St & 11th St,Signalized,109,1132,24,24,1156,352,,,,,,
+Volume,3,Peachtree St & 12th St,Signalized,69,1076,89,65,1140,130,,,,,,
+Volume,4,Peachtree St & 13th St,Signalized,,1152,40,138,1177,4,,,,,,
+Volume,5,Peachtree St & 14th St,Signalized,623,966,251,566,886,578,,,,,,
+
+[Storage]
+RECORDNAME,INTID,NAME,CONTROL,NBL,NBT,NBR,SBL,SBT,SBR,EBL,EBT,EBR,WBL,WBT,WBR
+Storage,1,Peachtree St & 10th St,Signalized,120,,250,250,,250,,,,,,
+Storage,2,Peachtree St & 11th St,Signalized,250,,250,250,,250,,,,,,
+Storage,3,Peachtree St & 12th St,Signalized,250,,250,250,,250,,,,,,
+Storage,4,Peachtree St & 13th St,Signalized,,,250,250,,250,,,,,,
+Storage,5,Peachtree St & 14th St,Signalized,250,,250,250,,250,,,,,,
+
+[PHF]
+RECORDNAME,INTID,NAME,CONTROL,NBL,NBT,NBR,SBL,SBT,SBR,EBL,EBT,EBR,WBL,WBT,WBR
+PHF,1,Peachtree St & 10th St,Signalized,0.92,0.92,0.92,0.92,0.92,0.92,,,,,,
+PHF,2,Peachtree St & 11th St,Signalized,0.92,0.92,0.92,0.92,0.92,0.92,,,,,,
+PHF,3,Peachtree St & 12th St,Signalized,0.92,0.92,0.92,0.92,0.92,0.92,,,,,,
+PHF,4,Peachtree St & 13th St,Signalized,,0.92,0.92,0.92,0.92,0.92,,,,,,
+PHF,5,Peachtree St & 14th St,Signalized,0.92,0.92,0.92,0.92,0.92,0.92,,,,,,
+
+[HeavyVeh]
+RECORDNAME,INTID,NAME,CONTROL,NBL,NBT,NBR,SBL,SBT,SBR,EBL,EBT,EBR,WBL,WBT,WBR
+Heavy,1,Peachtree St & 10th St,Signalized,1.7,2.9,4.1,0.0,0.5,0.0,,,,,,
+Heavy,2,Peachtree St & 11th St,Signalized,7.4,9.0,0.0,0.0,0.3,0.0,,,,,,
+Heavy,3,Peachtree St & 12th St,Signalized,5.9,2.6,0.0,0.0,0.4,0.0,,,,,,
+Heavy,4,Peachtree St & 13th St,Signalized,,2.8,0.0,0.0,0.3,0.0,,,,,,
+Heavy,5,Peachtree St & 14th St,Signalized,1.9,2.9,1.6,3.6,0.5,1.4,,,,,,
+
+[SatFlow]
+RECORDNAME,INTID,NAME,CONTROL,NBL,NBT,NBR,SBL,SBT,SBR,EBL,EBT,EBR,WBL,WBT,WBR
+SatFlow,1,Peachtree St & 10th St,Signalized,,,,1286,1286,1286,,,,,,
+SatFlow,2,Peachtree St & 11th St,Signalized,1565,1565,1565,2000,2000,2000,,,,,,
+SatFlow,3,Peachtree St & 12th St,Signalized,,,,,,,,,,,,
+SatFlow,4,Peachtree St & 13th St,Signalized,,,,,,,,,,,,
+SatFlow,5,Peachtree St & 14th St,Signalized,1636,1636,1636,,,,,,,,,
+
+[VC]
+RECORDNAME,INTID,NAME,CONTROL,NBL,NBT,NBR,SBL,SBT,SBR,EBL,EBT,EBR,WBL,WBT,WBR
+VC,1,Peachtree St & 10th St,Signalized,,,,1.06,,,,,,,,
+VC,2,Peachtree St & 11th St,Signalized,,,,,,,,,,,,
+VC,3,Peachtree St & 12th St,Signalized,,,,,,,,,,,,
+VC,4,Peachtree St & 13th St,Signalized,,,,,,,,,,,,
+VC,5,Peachtree St & 14th St,Signalized,,,,,,,,,,,,
+
+[Delay]
+RECORDNAME,INTID,NAME,CONTROL,NBL,NBT,NBR,SBL,SBT,SBR,EBL,EBT,EBR,WBL,WBT,WBR
+Delay,1,Peachtree St & 10th St,Signalized,27.4,43.1,25.0,92.0,50.5,31.6,,,,,,
+Delay,2,Peachtree St & 11th St,Signalized,36.7,19.0,63.6,43.4,21.0,39.8,,,,,,
+Delay,3,Peachtree St & 12th St,Signalized,48.8,21.5,33.5,44.4,11.7,17.4,,,,,,
+Delay,4,Peachtree St & 13th St,Signalized,,4.3,4.0,12.4,5.7,,,,,,,
+Delay,5,Peachtree St & 14th St,Signalized,37.2,36.5,37.1,26.0,13.5,19.9,,,,,,
+
+[Queue95]
+RECORDNAME,INTID,NAME,CONTROL,NBL,NBT,NBR,SBL,SBT,SBR,EBL,EBT,EBR,WBL,WBT,WBR
+Queue95,1,Peachtree St & 10th St,Signalized,144,194,163,191,206,208,,,,,,
+Queue95,2,Peachtree St & 11th St,Signalized,191,206,195,171,206,165,,,,,,
+Queue95,3,Peachtree St & 12th St,Signalized,66,204,196,113,185,104,,,,,,
+Queue95,4,Peachtree St & 13th St,Signalized,,169,104,60,148,,,,,,,
+Queue95,5,Peachtree St & 14th St,Signalized,182,208,178,55,39,51,,,,,,
+
+[Queue50]
+RECORDNAME,INTID,NAME,CONTROL,NBL,NBT,NBR,SBL,SBT,SBR,EBL,EBT,EBR,WBL,WBT,WBR
+Queue50,1,Peachtree St & 10th St,Signalized,87,116,98,114,124,125,,,,,,
+Queue50,2,Peachtree St & 11th St,Signalized,115,124,117,102,124,99,,,,,,
+Queue50,3,Peachtree St & 12th St,Signalized,40,123,117,68,111,63,,,,,,
+Queue50,4,Peachtree St & 13th St,Signalized,,102,62,36,89,,,,,,,
+Queue50,5,Peachtree St & 14th St,Signalized,109,125,107,33,23,31,,,,,,
+
+[Splits]
+RECORDNAME,INTID,NAME,CONTROL,NBL,NBT,NBR,SBL,SBT,SBR,EBL,EBT,EBR,WBL,WBT,WBR
+Split,1,Peachtree St & 10th St,Signalized,,,,,,,,,,,,
+Split,2,Peachtree St & 11th St,Signalized,,,,,,,,,,,,
+Split,3,Peachtree St & 12th St,Signalized,,,,,,,,,,,,
+Split,4,Peachtree St & 13th St,Signalized,,,,,,,,,,,,
+Split,5,Peachtree St & 14th St,Signalized,,,,,,,,,,,,
+
+[Timing]
+RECORDNAME,INTID,NAME,CONTROL,VALUE
+CycleLength,1,Peachtree St & 10th St,Signalized,90.0
+Yellow,1,Peachtree St & 10th St,Signalized,3.5
+AllRed,1,Peachtree St & 10th St,Signalized,1.5
+Crosswalk,1,Peachtree St & 10th St,Signalized,60.0
+PedClearance,1,Peachtree St & 10th St,Signalized,18.0
+OverallDelay,1,Peachtree St & 10th St,Signalized,45.8
+CycleLength,2,Peachtree St & 11th St,Signalized,90.0
+Yellow,2,Peachtree St & 11th St,Signalized,3.5
+AllRed,2,Peachtree St & 11th St,Signalized,1.5
+Crosswalk,2,Peachtree St & 11th St,Signalized,60.0
+PedClearance,2,Peachtree St & 11th St,Signalized,18.0
+OverallDelay,2,Peachtree St & 11th St,Signalized,23.7
+CycleLength,3,Peachtree St & 12th St,Signalized,90.0
+Yellow,3,Peachtree St & 12th St,Signalized,3.5
+AllRed,3,Peachtree St & 12th St,Signalized,1.5
+Crosswalk,3,Peachtree St & 12th St,Signalized,64.0
+PedClearance,3,Peachtree St & 12th St,Signalized,11.0
+OverallDelay,3,Peachtree St & 12th St,Signalized,18.7
+CycleLength,4,Peachtree St & 13th St,Signalized,90.0
+Yellow,4,Peachtree St & 13th St,Signalized,3.5
+AllRed,4,Peachtree St & 13th St,Signalized,1.5
+Crosswalk,4,Peachtree St & 13th St,Signalized,60.0
+PedClearance,4,Peachtree St & 13th St,Signalized,18.0
+OverallDelay,4,Peachtree St & 13th St,Signalized,5.4
+CycleLength,5,Peachtree St & 14th St,Signalized,90.0
+Yellow,5,Peachtree St & 14th St,Signalized,3.5
+AllRed,5,Peachtree St & 14th St,Signalized,1.5
+Crosswalk,5,Peachtree St & 14th St,Signalized,60.0
+PedClearance,5,Peachtree St & 14th St,Signalized,18.0
+OverallDelay,5,Peachtree St & 14th St,Signalized,27.4
+

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Downloaded real data (fetch with scripts/download_data.py)
+/data/
+*.csv.gz
+
+# Local outputs
+/out/
+*.xlsx
+!tests/**/*.xlsx

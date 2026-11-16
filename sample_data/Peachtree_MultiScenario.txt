@@ -1,0 +1,379 @@
+# Peachtree St Corridor (Atlanta) -- MULTI-SCENARIO QA/QC demonstration.
+# EXISTING is the real NGSIM field measurement. No-Build and Build are horizon-year
+# PROJECTIONS (documented growth) with four labeled modeling defects injected to
+# exercise the auditor (see scripts/build_sample.py docstring / docs/DATA.md).
+
+HCM 7th Edition Signalized Intersection Summary
+1: Peachtree St & 10th St            Scenario: Existing
+Intersection: 1   Control Type: Signalized   Methodology: HCM7
+Cycle Length (s): 90   Corridor: Peachtree St Corridor (NGSIM)
+
+Movement                   NBL     NBT     NBR     SBL     SBT     SBR
+Lane Configurations          L      TT       R       L      TT       R
+Storage Length (ft)        120       -     250     250       -     250
+Volume (veh/h)             408     729     258     328     750     272
+Peak Hour Factor          0.92    0.92    0.92    0.92    0.92    0.92
+Heavy Vehicles (%)         1.7     2.9     4.1     0.0     0.5     0.0
+Sat Flow (veh/h/ln)          -       -       -    1286    1286    1286
+v/c Ratio                    -       -       -       -       -       -
+Control Delay (s)         22.5    35.3    20.5    48.7    41.4    25.9
+LOS                          C       D       C       D       D       C
+Queue 50th (ft)              -       -       -       -       -       -
+Queue 95th (ft)            122     164     138     162     175     176
+Phase Split (s)              -       -       -       -       -       -
+
+Intersection Summary
+Overall Delay (s): 34.3   Overall LOS: C
+Yellow (s): 3.5   All-Red (s): 1.5
+Crosswalk Length (ft): 60   Ped Clearance FDW (s): 18.0
+
+
+HCM 7th Edition Signalized Intersection Summary
+2: Peachtree St & 11th St            Scenario: Existing
+Intersection: 2   Control Type: Signalized   Methodology: HCM7
+Cycle Length (s): 90   Corridor: Peachtree St Corridor (NGSIM)
+
+Movement                   NBL     NBT     NBR     SBL     SBT     SBR
+Lane Configurations          L      TT       R       L      TT       R
+Storage Length (ft)        250       -     250     250       -     250
+Volume (veh/h)              94     976      21      21     997     303
+Peak Hour Factor          0.92    0.92    0.92    0.92    0.92    0.92
+Heavy Vehicles (%)         7.4     2.5     0.0     0.0     0.3     0.0
+Sat Flow (veh/h/ln)       1565    1565    1565    2000    2000    2000
+v/c Ratio                    -       -       -       -       -       -
+Control Delay (s)         30.1    15.6    52.1    35.6    17.2    32.6
+LOS                          C       B       D       D       B       C
+Queue 50th (ft)              -       -       -       -       -       -
+Queue 95th (ft)            162     175     166     145     174     140
+Phase Split (s)              -       -       -       -       -       -
+
+Intersection Summary
+Overall Delay (s): 19.5   Overall LOS: B
+Yellow (s): 3.5   All-Red (s): 1.5
+Crosswalk Length (ft): 60   Ped Clearance FDW (s): 18.0
+
+
+HCM 7th Edition Signalized Intersection Summary
+3: Peachtree St & 12th St            Scenario: Existing
+Intersection: 3   Control Type: Signalized   Methodology: HCM7
+Cycle Length (s): 90   Corridor: Peachtree St Corridor (NGSIM)
+
+Movement                   NBL     NBT     NBR     SBL     SBT     SBR
+Lane Configurations          L      TT       R       L      TT       R
+Storage Length (ft)        250       -     250     250       -     250
+Volume (veh/h)              59     927      77      56     983     112
+Peak Hour Factor          0.92    0.92    0.92    0.92    0.92    0.92
+Heavy Vehicles (%)         5.9     2.6     0.0     0.0     0.4     0.0
+Sat Flow (veh/h/ln)          -       -       -       -       -       -
+v/c Ratio                    -       -       -       -       -       -
+Control Delay (s)         40.0    17.6    27.5    36.4     9.6    14.3
+LOS                          D       B       C       D       A       B
+Queue 50th (ft)              -       -       -       -       -       -
+Queue 95th (ft)             56     173     166      96     157      88
+Phase Split (s)              -       -       -       -       -       -
+
+Intersection Summary
+Overall Delay (s): 15.3   Overall LOS: B
+Yellow (s): 3.5   All-Red (s): 1.5
+Crosswalk Length (ft): 64   Ped Clearance FDW (s): 11.0
+
+
+HCM 7th Edition Signalized Intersection Summary
+4: Peachtree St & 13th St            Scenario: Existing
+Intersection: 4   Control Type: Signalized   Methodology: HCM7
+Cycle Length (s): 90   Corridor: Peachtree St Corridor (NGSIM)
+
+Movement                   NBT     NBR     SBL     SBT     SBR
+Lane Configurations         TT       R       L      TT       R
+Storage Length (ft)          -     250     250       -     250
+Volume (veh/h)             994      35     118    1014       4
+Peak Hour Factor          0.92    0.92    0.92    0.92    0.92
+Heavy Vehicles (%)         2.8     0.0     0.0     0.3     0.0
+Sat Flow (veh/h/ln)          -       -       -       -       -
+v/c Ratio                    -       -       -       -       -
+Control Delay (s)          3.5     3.3    10.2     4.7       -
+LOS                          A       A       B       A       -
+Queue 50th (ft)              -       -       -       -       -
+Queue 95th (ft)            144      88      51     125       -
+Phase Split (s)              -       -       -       -       -
+
+Intersection Summary
+Overall Delay (s): 4.4   Overall LOS: A
+Yellow (s): 3.5   All-Red (s): 1.5
+Crosswalk Length (ft): 60   Ped Clearance FDW (s): 18.0
+
+
+HCM 7th Edition Signalized Intersection Summary
+5: Peachtree St & 14th St            Scenario: Existing
+Intersection: 5   Control Type: Signalized   Methodology: HCM7
+Cycle Length (s): 90   Corridor: Peachtree St Corridor (NGSIM)
+
+Movement                   NBL     NBT     NBR     SBL     SBT     SBR
+Lane Configurations          L      TT       R       L      TT       R
+Storage Length (ft)        250       -     250     250       -     250
+Volume (veh/h)             537     833     216     488     763     498
+Peak Hour Factor          0.92    0.92    0.92    0.92    0.92    0.92
+Heavy Vehicles (%)         1.9     2.9     1.6     3.6     0.5     1.4
+Sat Flow (veh/h/ln)       1636    1636    1636       -       -       -
+v/c Ratio                    -       -       -       -       -       -
+Control Delay (s)         30.5    29.9    30.4    21.3    11.1    16.3
+LOS                          C       C       C       C       B       B
+Queue 50th (ft)              -       -       -       -       -       -
+Queue 95th (ft)            154     176     151      46      33      43
+Phase Split (s)              -       -       -       -       -       -
+
+Intersection Summary
+Overall Delay (s): 22.4   Overall LOS: C
+Yellow (s): 3.5   All-Red (s): 1.5
+Crosswalk Length (ft): 60   Ped Clearance FDW (s): 18.0
+
+
+HCM 7th Edition Signalized Intersection Summary
+1: Peachtree St & 10th St            Scenario: No-Build
+Intersection: 1   Control Type: Signalized   Methodology: HCM7
+Cycle Length (s): 90   Corridor: Peachtree St Corridor (NGSIM)
+
+Movement                   NBL     NBT     NBR     SBL     SBT     SBR
+Lane Configurations          L      TT       R       L      TT       R
+Storage Length (ft)        120       -     250     250       -     250
+Volume (veh/h)             440     787     279     354     810     294
+Peak Hour Factor          0.92    0.92    0.92    0.92    0.92    0.92
+Heavy Vehicles (%)         1.7     2.9     4.1     0.0     0.5     0.0
+Sat Flow (veh/h/ln)          -       -       -    1286    1286    1286
+v/c Ratio                    -       -       -       -       -       -
+Control Delay (s)         24.8    38.8    22.6    52.0    45.5    28.5
+LOS                          C       D       C       D       D       C
+Queue 50th (ft)             81     108      91     107     115     116
+Queue 95th (ft)            134     181     152     178     192     194
+Phase Split (s)              -       -       -       -       -       -
+
+Intersection Summary
+Overall Delay (s): 37.6   Overall LOS: D
+Yellow (s): 3.5   All-Red (s): 1.5
+Crosswalk Length (ft): 60   Ped Clearance FDW (s): 18.0
+
+
+HCM 7th Edition Signalized Intersection Summary
+2: Peachtree St & 11th St            Scenario: No-Build
+Intersection: 2   Control Type: Signalized   Methodology: HCM7
+Cycle Length (s): 90   Corridor: Peachtree St Corridor (NGSIM)
+
+Movement                   NBL     NBT     NBR     SBL     SBT     SBR
+Lane Configurations          L      TT       R       L      TT       R
+Storage Length (ft)        250       -     250     250       -     250
+Volume (veh/h)             102    1054      23      23    1077     328
+Peak Hour Factor          0.92    0.92    0.92    0.92    0.92    0.92
+Heavy Vehicles (%)         7.4     2.5     0.0     0.0     0.3     0.0
+Sat Flow (veh/h/ln)       1565    1565    1565    2000    2000    2000
+v/c Ratio                    -       -       -       -       -       -
+Control Delay (s)         33.1    17.2    57.3    39.2    18.9    35.9
+LOS                          C       B       E       D       B       D
+Queue 50th (ft)            107     115     109      95     115      92
+Queue 95th (ft)            178     192     182     159     192     154
+Phase Split (s)              -       -       -       -       -       -
+
+Intersection Summary
+Overall Delay (s): 21.4   Overall LOS: C
+Yellow (s): 3.5   All-Red (s): 1.5
+Crosswalk Length (ft): 60   Ped Clearance FDW (s): 18.0
+
+
+HCM 7th Edition Signalized Intersection Summary
+3: Peachtree St & 12th St            Scenario: No-Build
+Intersection: 3   Control Type: Signalized   Methodology: HCM7
+Cycle Length (s): 90   Corridor: Peachtree St Corridor (NGSIM)
+
+Movement                   NBL     NBT     NBR     SBL     SBT     SBR
+Lane Configurations          L      TT       R       L      TT       R
+Storage Length (ft)        250       -     250     250       -     250
+Volume (veh/h)              64    1002      83      60    1062     120
+Peak Hour Factor          0.92    0.92    0.92    0.92    0.92    0.92
+Heavy Vehicles (%)         5.9     2.6     0.0     0.0     0.4     0.0
+Sat Flow (veh/h/ln)          -       -       -       -       -       -
+v/c Ratio                    -       -       -       -       -       -
+Control Delay (s)         44.0    19.4    30.3    40.0    10.6    15.7
+LOS                          D       B       C       D       B       B
+Queue 50th (ft)             37     114     109      63     103      58
+Queue 95th (ft)             62     191     182     106     172      97
+Phase Split (s)              -       -       -       -       -       -
+
+Intersection Summary
+Overall Delay (s): 16.9   Overall LOS: B
+Yellow (s): 3.5   All-Red (s): 1.5
+Crosswalk Length (ft): 64   Ped Clearance FDW (s): 11.0
+
+
+HCM 7th Edition Signalized Intersection Summary
+4: Peachtree St & 13th St            Scenario: No-Build
+Intersection: 4   Control Type: Signalized   Methodology: HCM7
+Cycle Length (s): 90   Corridor: Peachtree St Corridor (NGSIM)
+
+Movement                   NBT     NBR     SBL     SBT     SBR
+Lane Configurations         TT       R       L      TT       R
+Storage Length (ft)          -     250     250       -     250
+Volume (veh/h)            1073      38     128    1096       4
+Peak Hour Factor          0.92    0.92    0.92    0.92    0.92
+Heavy Vehicles (%)         2.8     0.0     0.0     0.3     0.0
+Sat Flow (veh/h/ln)          -       -       -       -       -
+v/c Ratio                    -       -       -       -       -
+Control Delay (s)          3.9     3.6    11.2     5.2       -
+LOS                          A       A       B       A       -
+Queue 50th (ft)             95      58      34      83       -
+Queue 95th (ft)            158      97      56     138       -
+Phase Split (s)              -       -       -       -       -
+
+Intersection Summary
+Overall Delay (s): 4.9   Overall LOS: A
+Yellow (s): 3.5   All-Red (s): 1.5
+Crosswalk Length (ft): 60   Ped Clearance FDW (s): 18.0
+
+
+HCM 7th Edition Signalized Intersection Summary
+5: Peachtree St & 14th St            Scenario: No-Build
+Intersection: 5   Control Type: Signalized   Methodology: HCM7
+Cycle Length (s): 90   Corridor: Peachtree St Corridor (NGSIM)
+
+Movement                   NBL     NBT     NBR     SBL     SBT     SBR
+Lane Configurations          L      TT       R       L      TT       R
+Storage Length (ft)        250       -     250     250       -     250
+Volume (veh/h)             580     900     233     527     824     538
+Peak Hour Factor          0.92    0.92    0.92    0.92    0.92    0.92
+Heavy Vehicles (%)         1.9     2.9     1.6     3.6     0.5     1.4
+Sat Flow (veh/h/ln)       1636    1636    1636       -       -       -
+v/c Ratio                    -       -       -       -       -       -
+Control Delay (s)         33.6    32.9    33.4    23.4    12.2    17.9
+LOS                          C       C       C       C       B       B
+Queue 50th (ft)            102     116     100      31      22      28
+Queue 95th (ft)            169     194     166      51      36      48
+Phase Split (s)              -       -       -       -       -       -
+
+Intersection Summary
+Overall Delay (s): 24.7   Overall LOS: C
+Yellow (s): 3.5   All-Red (s): 1.5
+Crosswalk Length (ft): 60   Ped Clearance FDW (s): 18.0
+
+
+HCM 7th Edition Signalized Intersection Summary
+1: Peachtree St & 10th St            Scenario: Build
+Intersection: 1   Control Type: Signalized   Methodology: HCM7
+Cycle Length (s): 90   Corridor: Peachtree St Corridor (NGSIM)
+
+Movement                   NBL     NBT     NBR     SBL     SBT     SBR
+Lane Configurations          L      TT       R       L      TT       R
+Storage Length (ft)        120       -     250     250       -     250
+Volume (veh/h)             473     845     299     380     869     315
+Peak Hour Factor          0.92    0.92    0.92    0.92    0.92    0.92
+Heavy Vehicles (%)         1.7     2.9     4.1     0.0     0.5     0.0
+Sat Flow (veh/h/ln)          -       -       -    1286    1286    1286
+v/c Ratio                    -       -       -    1.06       -       -
+Control Delay (s)         27.4    43.1    25.0    92.0    50.5    31.6
+LOS                          C       D       C       F       D       C
+Queue 50th (ft)             87     116      98     114     124     125
+Queue 95th (ft)            144     194     163     191     206     208
+Phase Split (s)              -       -       -       -       -       -
+
+Intersection Summary
+Overall Delay (s): 45.8   Overall LOS: D
+Yellow (s): 3.5   All-Red (s): 1.5
+Crosswalk Length (ft): 60   Ped Clearance FDW (s): 18.0
+
+
+HCM 7th Edition Signalized Intersection Summary
+2: Peachtree St & 11th St            Scenario: Build
+Intersection: 2   Control Type: Signalized   Methodology: HCM7
+Cycle Length (s): 90   Corridor: Peachtree St Corridor (NGSIM)
+
+Movement                   NBL     NBT     NBR     SBL     SBT     SBR
+Lane Configurations          L      TT       R       L      TT       R
+Storage Length (ft)        250       -     250     250       -     250
+Volume (veh/h)             109    1132      24      24    1156     352
+Peak Hour Factor          0.92    0.92    0.92    0.92    0.92    0.92
+Heavy Vehicles (%)         7.4     9.0     0.0     0.0     0.3     0.0
+Sat Flow (veh/h/ln)       1565    1565    1565    2000    2000    2000
+v/c Ratio                    -       -       -       -       -       -
+Control Delay (s)         36.7    19.0    63.6    43.4    21.0    39.8
+LOS                          D       B       E       D       C       D
+Queue 50th (ft)            115     124     117     102     124      99
+Queue 95th (ft)            191     206     195     171     206     165
+Phase Split (s)              -       -       -       -       -       -
+
+Intersection Summary
+Overall Delay (s): 23.7   Overall LOS: C
+Yellow (s): 3.5   All-Red (s): 1.5
+Crosswalk Length (ft): 60   Ped Clearance FDW (s): 18.0
+
+
+HCM 7th Edition Signalized Intersection Summary
+3: Peachtree St & 12th St            Scenario: Build
+Intersection: 3   Control Type: Signalized   Methodology: HCM7
+Cycle Length (s): 90   Corridor: Peachtree St Corridor (NGSIM)
+
+Movement                   NBL     NBT     NBR     SBL     SBT     SBR
+Lane Configurations          L      TT       R       L      TT       R
+Storage Length (ft)        250       -     250     250       -     250
+Volume (veh/h)              69    1076      89      65    1140     130
+Peak Hour Factor          0.92    0.92    0.92    0.92    0.92    0.92
+Heavy Vehicles (%)         5.9     2.6     0.0     0.0     0.4     0.0
+Sat Flow (veh/h/ln)          -       -       -       -       -       -
+v/c Ratio                    -       -       -       -       -       -
+Control Delay (s)         48.8    21.5    33.5    44.4    11.7    17.4
+LOS                          D       C       C       D       B       B
+Queue 50th (ft)             40     123     117      68     111      63
+Queue 95th (ft)             66     204     196     113     185     104
+Phase Split (s)              -       -       -       -       -       -
+
+Intersection Summary
+Overall Delay (s): 18.7   Overall LOS: B
+Yellow (s): 3.5   All-Red (s): 1.5
+Crosswalk Length (ft): 64   Ped Clearance FDW (s): 11.0
+
+
+HCM 7th Edition Signalized Intersection Summary
+4: Peachtree St & 13th St            Scenario: Build
+Intersection: 4   Control Type: Signalized   Methodology: HCM7
+Cycle Length (s): 90   Corridor: Peachtree St Corridor (NGSIM)
+
+Movement                   NBT     NBR     SBL     SBT     SBR
+Lane Configurations         TT       R       L      TT       R
+Storage Length (ft)          -     250     250       -     250
+Volume (veh/h)            1152      40     138    1177       4
+Peak Hour Factor          0.92    0.92    0.92    0.92    0.92
+Heavy Vehicles (%)         2.8     0.0     0.0     0.3     0.0
+Sat Flow (veh/h/ln)          -       -       -       -       -
+v/c Ratio                    -       -       -       -       -
+Control Delay (s)          4.3     4.0    12.4     5.7       -
+LOS                          A       A       B       A       -
+Queue 50th (ft)            102      62      36      89       -
+Queue 95th (ft)            169     104      60     148       -
+Phase Split (s)              -       -       -       -       -
+
+Intersection Summary
+Overall Delay (s): 5.4   Overall LOS: A
+Yellow (s): 3.5   All-Red (s): 1.5
+Crosswalk Length (ft): 60   Ped Clearance FDW (s): 18.0
+
+
+HCM 7th Edition Signalized Intersection Summary
+5: Peachtree St & 14th St            Scenario: Build
+Intersection: 5   Control Type: Signalized   Methodology: HCM7
+Cycle Length (s): 90   Corridor: Peachtree St Corridor (NGSIM)
+
+Movement                   NBL     NBT     NBR     SBL     SBT     SBR
+Lane Configurations          L      TT       R       L      TT       R
+Storage Length (ft)        250       -     250     250       -     250
+Volume (veh/h)             623     966     251     566     886     578
+Peak Hour Factor          0.92    0.92    0.92    0.92    0.92    0.92
+Heavy Vehicles (%)         1.9     2.9     1.6     3.6     0.5     1.4
+Sat Flow (veh/h/ln)       1636    1636    1636       -       -       -
+v/c Ratio                    -       -       -       -       -       -
+Control Delay (s)         37.2    36.5    37.1    26.0    13.5    19.9
+LOS                          D       D       D       C       B       B
+Queue 50th (ft)            109     125     107      33      23      31
+Queue 95th (ft)            182     208     178      55      39      51
+Phase Split (s)              -       -       -       -       -       -
+
+Intersection Summary
+Overall Delay (s): 27.4   Overall LOS: C
+Yellow (s): 3.5   All-Red (s): 1.5
+Crosswalk Length (ft): 60   Ped Clearance FDW (s): 18.0
+
