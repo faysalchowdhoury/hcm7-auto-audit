@@ -1,0 +1,104 @@
+{
+  "corridor": "Demonstration Arterial (hypothetical scenario, not field data)",
+  "note": "Volumes are [left, through, right] in veh/h. EB/WB is the major street.",
+  "hourly_profile": [[6, 0.58], [7, 1.00], [8, 0.91], [9, 0.67], [10, 0.62], [11, 0.70],
+                     [12, 0.76], [13, 0.69], [14, 0.74], [15, 0.88], [16, 0.96], [17, 1.00]],
+  "signalized": [
+    {
+      "name": "A Street", "speed_mph": 35, "pct_heavy": 4, "cbd": false,
+      "base_sat_flow": 1900, "lane_width_ft": 12, "phf": {"AM": 0.92, "PM": 0.94},
+      "warrant_lanes": {"major": 2, "minor": 2},
+      "arrival_type": {"EB": 3, "WB": 3, "NB": 3, "SB": 3},
+      "geometry": {
+        "EB": {"left_lanes": 1, "left_storage_ft": 250, "through_lanes": 2},
+        "WB": {"left_lanes": 1, "left_storage_ft": 250, "through_lanes": 2},
+        "NB": {"left_lanes": 1, "left_storage_ft": 150, "through_lanes": 1},
+        "SB": {"left_lanes": 1, "left_storage_ft": 150, "through_lanes": 1}
+      },
+      "volumes": {
+        "AM": {"EB": [110, 920, 90], "WB": [80, 640, 60], "NB": [70, 210, 60], "SB": [60, 160, 70]},
+        "PM": {"EB": [100, 760, 80], "WB": [130, 990, 85], "NB": [85, 200, 90], "SB": [75, 240, 95]}
+      },
+      "timing": {
+        "AM": {"cycle": 100, "major_left": 15, "major_through": 45, "minor_left": 12, "minor_through": 28},
+        "PM": {"cycle": 110, "major_left": 17, "major_through": 49, "minor_left": 13, "minor_through": 31}
+      }
+    },
+    {
+      "name": "B Avenue", "speed_mph": 35, "pct_heavy": 5, "cbd": false,
+      "base_sat_flow": 1900, "lane_width_ft": 12, "phf": {"AM": 0.90, "PM": 0.93},
+      "warrant_lanes": {"major": 2, "minor": 2},
+      "arrival_type": {"EB": 4, "WB": 3, "NB": 3, "SB": 3},
+      "geometry": {
+        "EB": {"left_lanes": 1, "left_storage_ft": 200, "through_lanes": 2, "right_storage_ft": 150},
+        "WB": {"left_lanes": 1, "left_storage_ft": 200, "through_lanes": 2, "right_storage_ft": 150},
+        "NB": {"left_lanes": 1, "left_storage_ft": 125, "through_lanes": 1},
+        "SB": {"left_lanes": 1, "left_storage_ft": 125, "through_lanes": 1}
+      },
+      "volumes": {
+        "AM": {"EB": [160, 1180, 150], "WB": [90, 700, 80], "NB": [120, 260, 80], "SB": [70, 180, 90]},
+        "PM": {"EB": [140, 880, 120], "WB": [190, 1290, 130], "NB": [130, 250, 110], "SB": [120, 300, 150]}
+      },
+      "timing": {
+        "AM": {"cycle": 100, "major_left": 16, "major_through": 46, "minor_left": 13, "minor_through": 25},
+        "PM": {"cycle": 100, "major_left": 16, "major_through": 46, "minor_left": 13, "minor_through": 25}
+      }
+    },
+    {
+      "name": "C Road", "speed_mph": 45, "pct_heavy": 7, "cbd": false,
+      "base_sat_flow": 1900, "lane_width_ft": 11, "phf": {"AM": 0.91, "PM": 0.95},
+      "warrant_lanes": {"major": 2, "minor": 2},
+      "arrival_type": {"EB": 4, "WB": 4, "NB": 3, "SB": 3},
+      "geometry": {
+        "EB": {"left_lanes": 1, "left_storage_ft": 300, "through_lanes": 2},
+        "WB": {"left_lanes": 1, "left_storage_ft": 300, "through_lanes": 2},
+        "NB": {"left_lanes": 1, "left_storage_ft": 200, "through_lanes": 1},
+        "SB": {"left_lanes": 1, "left_storage_ft": 200, "through_lanes": 1}
+      },
+      "volumes": {
+        "AM": {"EB": [95, 990, 70], "WB": [60, 610, 40], "NB": [55, 140, 50], "SB": [40, 110, 65]},
+        "PM": {"EB": [80, 720, 55], "WB": [105, 1080, 60], "NB": [65, 130, 70], "SB": [60, 160, 90]}
+      },
+      "timing": {
+        "AM": {"cycle": 100, "major_left": 15, "major_through": 51, "minor_left": 11, "minor_through": 23},
+        "PM": {"cycle": 110, "major_left": 17, "major_through": 56, "minor_left": 12, "minor_through": 25}
+      }
+    },
+    {
+      "name": "D Boulevard", "speed_mph": 35, "pct_heavy": 3, "cbd": false,
+      "base_sat_flow": 1900, "lane_width_ft": 12, "phf": {"AM": 0.93, "PM": 0.95},
+      "warrant_lanes": {"major": 2, "minor": 2},
+      "arrival_type": {"EB": 3, "WB": 2, "NB": 3, "SB": 3},
+      "geometry": {
+        "EB": {"left_lanes": 1, "left_storage_ft": 275, "through_lanes": 2, "right_storage_ft": 200},
+        "WB": {"left_lanes": 1, "left_storage_ft": 275, "through_lanes": 2, "right_storage_ft": 200},
+        "NB": {"left_lanes": 1, "left_storage_ft": 200, "through_lanes": 2},
+        "SB": {"left_lanes": 1, "left_storage_ft": 200, "through_lanes": 2}
+      },
+      "volumes": {
+        "AM": {"EB": [180, 960, 170], "WB": [140, 720, 110], "NB": [190, 520, 140], "SB": [120, 390, 130]},
+        "PM": {"EB": [210, 850, 190], "WB": [230, 1150, 160], "NB": [200, 480, 180], "SB": [190, 640, 210]}
+      },
+      "timing": {
+        "AM": {"cycle": 120, "major_left": 20, "major_through": 46, "minor_left": 21, "minor_through": 33},
+        "PM": {"cycle": 120, "major_left": 21, "major_through": 46, "minor_left": 20, "minor_through": 33}
+      }
+    }
+  ],
+  "unsignalized": [
+    {
+      "name": "E Lane", "speed_mph": 35, "warrant_lanes": {"major": 2, "minor": 1},
+      "volumes": {
+        "AM": {"EB": [40, 990, 30], "WB": [20, 640, 15], "NB": [60, 25, 45], "SB": [20, 15, 30]},
+        "PM": {"EB": [35, 790, 40], "WB": [30, 1010, 20], "NB": [55, 20, 40], "SB": [70, 30, 75]}
+      }
+    },
+    {
+      "name": "F Court", "speed_mph": 30, "warrant_lanes": {"major": 1, "minor": 1},
+      "volumes": {
+        "AM": {"EB": [30, 190, 25], "WB": [20, 160, 15], "NB": [45, 90, 35], "SB": [20, 70, 30]},
+        "PM": {"EB": [35, 230, 30], "WB": [30, 225, 20], "NB": [50, 95, 35], "SB": [35, 110, 40]}
+      }
+    }
+  ]
+}

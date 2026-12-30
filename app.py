@@ -142,8 +142,9 @@ with tab1:
                 colors.append(LOS_COLOR.get(sc.overall_los, "#4a6fa5"))
         fig.add_bar(x=names, y=delays, marker_color=colors)
         fig.update_layout(height=360, yaxis_title=f"Overall delay (s/veh) — {last}",
-                          margin=dict(t=20, b=10))
-        st.plotly_chart(fig, use_container_width=True)
+                          margin=dict(t=20, b=10),
+                          font=dict(family="Times New Roman"), template="plotly_white")
+        st.plotly_chart(fig, use_container_width=True, theme=None)
     except Exception as e:
         st.caption(f"(install plotly for charts: {e})")
 

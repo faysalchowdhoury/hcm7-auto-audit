@@ -1,0 +1,9 @@
+intersection,period,cycle_s,EB_delay_s,EB_los,WB_delay_s,WB_los,NB_delay_s,NB_los,SB_delay_s,SB_los,delay_s,los,critical_vc,max_vc,movements_over_capacity,movements_los_e_or_f,bays_over_storage
+A Street,AM,100,32.7,C,26.5,C,46.9,D,43.1,D,33.9,C,0.715,0.782,0,2,2
+A Street,PM,110,31.0,C,37.2,D,53.0,D,58.0,E,40.2,D,0.784,0.835,0,4,3
+B Avenue,AM,100,33.7,C,25.4,C,94.0,F,57.3,E,42.7,D,0.927,1.036,1,4,4
+B Avenue,PM,100,24.1,C,48.9,D,104.7,F,186.7,F,69.3,E,1.054,1.350,2,6,5
+C Road,AM,100,20.7,C,15.8,B,49.9,D,46.9,D,24.7,C,0.678,0.742,0,1,0
+C Road,PM,110,18.2,B,22.5,C,55.1,E,63.9,E,29.1,C,0.728,0.827,0,4,0
+D Boulevard,AM,120,46.1,D,43.5,D,60.1,E,47.8,D,48.9,D,0.842,0.868,0,5,6
+D Boulevard,PM,120,44.7,D,69.6,E,62.8,E,103.5,F,69.2,E,1.002,1.101,1,6,6

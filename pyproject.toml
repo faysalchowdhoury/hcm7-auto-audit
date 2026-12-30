@@ -5,9 +5,9 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "hcm7-auto-audit"
 version = "0.1.0"
-description = "Zero-touch HCM 7th Edition QA/QC auditor and multi-scenario report generator"
+description = "HCM-based intersection analysis, MUTCD warrant screening and QA/QC auditing of Synchro, HCS7 and SIDRA exports"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 dependencies = [
     "pandas>=2.0",
@@ -23,7 +23,8 @@ figures = ["matplotlib>=3.7"]
 dev = ["pytest>=7.4"]
 
 [tool.setuptools]
-packages = ["src"]
+packages = ["src", "src.hcm7audit"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]

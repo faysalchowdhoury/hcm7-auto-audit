@@ -1,0 +1,7 @@
+intersection,control,major_lanes,minor_lanes,reduced_thresholds,w1_condA_hours,w1_condB_hours,w1_comboA_hours,w1_comboB_hours,w1_met,w2_hours_above_curve,w2_met,w3_hours_above_curve,w3_met,aws_hours,aws_met
+A Street,signal,2,2,False,11,12,12,12,True,12,True,9,True,12,True
+B Avenue,signal,2,2,False,12,12,12,12,True,12,True,12,True,12,True
+C Road,signal,2,2,True,12,12,12,12,True,12,True,12,True,12,True
+D Boulevard,signal,2,2,False,12,12,12,12,True,12,True,12,True,12,True
+E Lane,two-way stop,2,1,False,3,12,7,12,True,8,True,4,True,6,False
+F Court,two-way stop,1,1,False,3,0,7,0,False,0,False,0,False,9,True
